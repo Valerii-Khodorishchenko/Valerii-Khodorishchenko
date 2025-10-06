@@ -1,4 +1,4 @@
-## Hi there 👋
+# Hi there! 👈(▀̿Ĺ̯▀̿ ̿👈) I am a Python developer (▀̿Ĺ̯▀̿ ̿)
 
 <!--
 **Valerii-Khodorishchenko/Valerii-Khodorishchenko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
